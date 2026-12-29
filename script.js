@@ -132,7 +132,7 @@
     const cleanCat = sanitizeText(d.category || '', 40).toLowerCase();
     const category = ALLOWED_CATEGORIES.has(cleanCat) ? cleanCat : '';
     if (!category) {
-      errors.category = 'Alege o categorie.';
+      errors.category = 'Elige una categoría.';
     }
 
     let pack = null;
@@ -141,7 +141,7 @@
       if (ALLOWED_PACKS.has(cleanPack)) {
         pack = cleanPack;
       } else {
-        errors.pack = 'Alege unul dintre pachetele promoționale.';
+        errors.pack = 'Elige uno de los paquetes promocionales.';
       }
     }
 
@@ -155,7 +155,7 @@
       callDays.push(day);
     }
     if (!callDays.length) {
-      errors.days = 'Selectează cel puțin o zi disponibilă.';
+      errors.days = 'Selecciona al menos un día disponible.';
     }
 
     const rawIntervals = Array.isArray(d.callIntervals || d.call_intervals)
@@ -170,24 +170,24 @@
       callIntervals.push(iv);
     }
     if (!callIntervals.length) {
-      errors.intervals = 'Selectează cel puțin un interval orar.';
+      errors.intervals = 'Selecciona al menos una franja horaria.';
     }
 
     const email = sanitizeEmail(d.email);
     if (!email) {
-      errors.email = 'Introdu o adresă de email validă.';
+      errors.email = 'Introduce una dirección de correo electrónico válida.';
     }
 
     const phone = sanitizePhone(d.phone);
     if (!phone) {
-      errors.phone = 'Introdu un număr de telefon valid (minim 9 cifre).';
+      errors.phone = 'Introduce un número de teléfono válido (mínimo 9 dígitos).';
     }
 
     const service = sanitizeText(d.service || '', 120);
     const turnstileToken = String(d.turnstileToken || '').trim();
     if (opts.requireTurnstile) {
       if (turnstileToken.length < 10 || turnstileToken.length > 2048) {
-        errors.turnstile = 'Confirmă verificarea Cloudflare Turnstile.';
+        errors.turnstile = 'Confirma la verificación de Cloudflare Turnstile.';
       }
     }
 
@@ -397,16 +397,16 @@
     }
 
     if (name.length < 2 || name.length > 120) {
-      errors.name = 'Introdu un nume valid (2–120 caractere).';
+      errors.name = 'Introduce un nombre válido (2–120 caracteres).';
     }
     if (!EMAIL_RE.test(email) || email.length > 200) {
-      errors.email = 'Introdu o adresă de email validă.';
+      errors.email = 'Introduce una dirección de correo electrónico válida.';
     }
     if (phone.length > 30) {
-      errors.phone = 'Numărul de telefon este prea lung.';
+      errors.phone = 'El número de teléfono es demasiado largo.';
     }
     if (message.length < 5 || message.length > 2000) {
-      errors.message = 'Descrie pe scurt proiectul (minim 5 caractere).';
+      errors.message = 'Describe brevemente el proyecto (mínimo 5 caracteres).';
     }
 
     return {
@@ -508,24 +508,24 @@
   function formatTurnstileError(errorCode) {
     const code = String(errorCode || '').trim();
     if (code === '110200') {
-      return 'Domeniul curent nu este autorizat în Cloudflare Turnstile (cod 110200). Adaugă domeniul în panoul Cloudflare.';
+      return 'El dominio actual no está autorizado en Cloudflare Turnstile (código 110200). Añade el dominio en el panel de Cloudflare.';
     }
     if (code === '110100' || code === '110110') {
-      return `Cheia Cloudflare Turnstile configurată este invalidă (cod ${code}).`;
+      return `La clave de Cloudflare Turnstile configurada no es válida (código ${code}).`;
     }
     if (code === '200100') {
-      return 'Ceasul dispozitivului pare desincronizat (cod 200100). Verifică ora sistemului și reîncearcă.';
+      return 'El reloj del dispositivo parece desincronizado (código 200100). Comprueba la hora del sistema y vuelve a intentarlo.';
     }
     if (code === '200500') {
-      return 'Browserul sau o extensie (ex. AdBlock, Brave Shields) blochează Cloudflare Turnstile (cod 200500). Dezactivează blocarea pentru acest site și reîncearcă.';
+      return 'El navegador o una extensión (ej. AdBlock, Brave Shields) bloquea Cloudflare Turnstile (código 200500). Desactiva el bloqueo para este sitio y vuelve a intentarlo.';
     }
     if (/^(300|600)/.test(code)) {
-      return `Verificarea Turnstile a eșuat (cod ${code}). Reîncearcă sau dezactivează temporar extensiile de blocare.`;
+      return `La verificación Turnstile ha fallado (código ${code}). Vuelve a intentarlo o desactiva temporalmente las extensiones de bloqueo.`;
     }
     if (code) {
-      return `Verificarea Turnstile a eșuat (cod ${code}). Reîncearcă.`;
+      return `La verificación Turnstile ha fallado (código ${code}). Vuelve a intentarlo.`;
     }
-    return 'Verificarea Turnstile a eșuat. Reîncearcă.';
+    return 'La verificación Turnstile ha fallado. Vuelve a intentarlo.';
   }
 
   function resolveBookingGateState(opts) {
@@ -696,12 +696,12 @@
         ok: false,
         error:
           (data && typeof data.error === 'string' && data.error) ||
-          'Verificarea pe server a eșuat. Reîncearcă.',
+          'La verificación en el servidor ha fallado. Vuelve a intentarlo.',
       };
     } catch {
       return {
         ok: false,
-        error: 'Nu am putut contacta serverul de verificare. Verifică conexiunea și reîncearcă.',
+        error: 'No se pudo contactar con el servidor de verificación. Comprueba la conexión y vuelve a intentarlo.',
       };
     }
   }
@@ -1249,7 +1249,7 @@
       if (result.spam) {
         form.reset();
         renderSelectedServices([]);
-        showStatus('success', 'Mulțumim! Solicitarea a fost înregistrată.');
+        showStatus('success', '¡Gracias! La solicitud ha sido registrada.');
         return;
       }
 
@@ -1268,7 +1268,7 @@
       try {
         const last = Number(localStorage.getItem(COOLDOWN_KEY) || 0);
         if (Date.now() - last < COOLDOWN_MS) {
-          showStatus('error', 'Ai trimis deja o solicitare acum câteva secunde. Încearcă din nou imediat.');
+          showStatus('error', 'Ya enviaste una solicitud hace unos segundos. Vuelve a intentarlo en un momento.');
           return;
         }
       } catch {
@@ -1290,7 +1290,7 @@
 
       submitBtn.disabled = true;
       const originalLabel = submitBtn.textContent;
-      submitBtn.textContent = requireTurnstile && config.supabaseUrl ? 'Se verifică...' : 'Se trimite...';
+      submitBtn.textContent = requireTurnstile && config.supabaseUrl ? 'Verificando...' : 'Enviando...';
 
       try {
         if (requireTurnstile && config.supabaseUrl) {
@@ -1300,11 +1300,11 @@
               turnstileToken = '';
               window.turnstile.reset(turnstileWidgetId);
             }
-            setError('turnstile', verifyResult.error || 'Verificarea Turnstile a eșuat. Reîncearcă.');
+            setError('turnstile', verifyResult.error || 'La verificación Turnstile ha fallado. Vuelve a intentarlo.');
             shakeActivePanel();
             return;
           }
-          submitBtn.textContent = 'Se trimite...';
+          submitBtn.textContent = 'Enviando...';
         }
 
         const res = await supabaseInsert('leads', payload);
@@ -1323,19 +1323,19 @@
         if (typeof clearCatalogSelection === 'function') clearCatalogSelection();
         showStatus(
           'success',
-          'Mulțumim! Am primit mesajul tău și revenim în cel mai scurt timp.'
+          '¡Gracias! Hemos recibido tu mensaje y nos pondremos en contacto contigo lo antes posible.'
         );
       } catch {
         trackEvent('lead_submit_error', payload.plan, { cta_source: payload.cta_source });
         // Preserve user inputs on error & offer mailto fallback so a lead is never lost.
         const mailto = `mailto:${encodeURIComponent(config.fallbackEmail || 'contact@hrldev.ro')}?subject=${encodeURIComponent(
-          `Solicitare HrlDEV (${payload.plan})`
+          `Solicitud HrlDEV (${payload.plan})`
         )}&body=${encodeURIComponent(
-          `Nume: ${payload.name}\nEmail: ${payload.email}\nTelefon: ${payload.phone || '-'}\n\n${payload.message}`
+          `Nombre: ${payload.name}\nCorreo electrónico: ${payload.email}\nTeléfono: ${payload.phone || '-'}\n\n${payload.message}`
         )}`;
         showStatus(
           'error',
-          `Nu am putut trimite formularul acum. Datele tale au rămas completate, poți încerca din nou sau <a href="${mailto}">trimite direct prin email</a>.`
+          `No hemos podido enviar el formulario ahora. Tus datos siguen rellenados, puedes volver a intentarlo o <a href="${mailto}">enviarlo directamente por correo electrónico</a>.`
         );
       } finally {
         submitBtn.disabled = false;
@@ -1503,16 +1503,16 @@
       statusBox.className = 'form-status is-visible form-status--error';
       statusBox.textContent = '';
       const prefix = document.createTextNode(
-        'Nu am putut trimite solicitarea acum. Datele tale au rămas completate, poți încerca din nou sau '
+        'No hemos podido enviar la solicitud ahora. Tus datos siguen rellenados, puedes volver a intentarlo o '
       );
       const mailto = `mailto:${encodeURIComponent(config.fallbackEmail || 'contact@hrldev.ro')}?subject=${encodeURIComponent(
-        `Solicitare HrlDEV (${planSlug})`
+        `Solicitud HrlDEV (${planSlug})`
       )}&body=${encodeURIComponent(
-        `Email: ${leadData.email}\nTelefon: ${leadData.phone}\n\n${messageText}`
+        `Correo electrónico: ${leadData.email}\nTeléfono: ${leadData.phone}\n\n${messageText}`
       )}`;
       const a = document.createElement('a');
       a.href = mailto;
-      a.textContent = 'trimite direct prin email';
+      a.textContent = 'enviarlo directamente por correo electrónico';
       const suffix = document.createTextNode('.');
       statusBox.appendChild(prefix);
       statusBox.appendChild(a);
@@ -1526,7 +1526,7 @@
         isLocalPreview,
         enableTurnstileOnLocalhost,
         localMessage:
-          'Verificarea Cloudflare Turnstile se activează automat pe domeniul public. În previzualizarea locală poți trimite formularul de test direct.',
+          'La verificación de Cloudflare Turnstile se activa automáticamente en el dominio público. En la vista previa local puedes enviar el formulario de prueba directamente.',
         getWidgetId: () => turnstileWidgetId,
         setWidgetId: (id) => {
           turnstileWidgetId = id;
@@ -2234,14 +2234,14 @@
       try {
         const last = Number(localStorage.getItem(COOLDOWN_KEY) || 0);
         if (Date.now() - last < WIZARD_COOLDOWN_MS) {
-          showStatusText('error', 'Ai trimis deja o solicitare acum câteva secunde. Încearcă din nou imediat.');
+          showStatusText('error', 'Ya enviaste una solicitud hace unos segundos. Vuelve a intentarlo en un momento.');
           return;
         }
         const sessionCount = Number(sessionStorage.getItem(SESSION_COUNT_KEY) || 0);
         if (sessionCount >= WIZARD_SESSION_LIMIT) {
           showStatusText(
             'error',
-            'Ai atins limita de solicitări pentru această sesiune. Te rugăm să încerci din nou mai târziu.'
+            'Has alcanzado el límite de solicitudes para esta sesión. Por favor, inténtalo de nuevo más tarde.'
           );
           return;
         }
@@ -2269,7 +2269,7 @@
 
       submitBtn.disabled = true;
       const originalLabel = submitBtn.textContent;
-      submitBtn.textContent = requireTurnstile && config.supabaseUrl ? 'Se verifică...' : 'Se trimite...';
+      submitBtn.textContent = requireTurnstile && config.supabaseUrl ? 'Verificando...' : 'Enviando...';
 
       try {
         if (requireTurnstile && config.supabaseUrl) {
@@ -2279,11 +2279,11 @@
               turnstileToken = '';
               window.turnstile.reset(turnstileWidgetId);
             }
-            setError('turnstile', verifyResult.error || 'Verificarea Turnstile a eșuat. Reîncearcă.');
+            setError('turnstile', verifyResult.error || 'La verificación Turnstile ha fallado. Vuelve a intentarlo.');
             shakeActivePanel();
             return;
           }
-          submitBtn.textContent = 'Se trimite...';
+          submitBtn.textContent = 'Enviando...';
         }
 
         const res = await supabaseInsert('leads', payload);
@@ -2705,7 +2705,7 @@
           const preCheck = currentGateState();
           if (preCheck.requireServerVerify) {
             syncProceedButton();
-            setStatus('', 'Verificăm pe server...');
+            setStatus('', 'Verificando en el servidor...');
             const verifyResult = await verifyTurnstileServerSide(tok, 'booking');
             if (attempt !== verifyAttemptId || !dialog.open) return;
 
@@ -2715,7 +2715,7 @@
               serverVerified = false;
               verifiedRedirectUrl = '';
               syncProceedButton();
-              setStatus('error', verifyResult.error || 'Verificarea pe server a eșuat. Reîncearcă.');
+              setStatus('error', verifyResult.error || 'La verificación en el servidor ha fallado. Vuelve a intentarlo.');
               if (window.turnstile && turnstileWidgetId !== null) {
                 window.turnstile.reset(turnstileWidgetId);
               }
@@ -2726,7 +2726,7 @@
 
           serverVerified = true;
           syncProceedButton();
-          setStatus('verified', 'Verificare reușită, te redirecționăm către calendar...');
+          setStatus('verified', 'Verificación completada, te redirigimos al calendario...');
           trackEvent('booking_turnstile_verified', activeCtx.ctaSource || 'booking-gate', {
             server_verified: preCheck.requireServerVerify,
           });
@@ -2740,7 +2740,7 @@
           serverVerified = false;
           verifiedRedirectUrl = '';
           syncProceedButton();
-          setStatus('error', 'Verificarea a expirat. Te rugăm să bifezi din nou.');
+          setStatus('error', 'La verificación ha caducado. Por favor, márcala de nuevo.');
         },
         onError: (errorCode) => {
           cancelRedirect();
@@ -2753,7 +2753,7 @@
           setStatus('error', formatTurnstileError(errorCode));
         },
         onUnavailable: () => {
-          setStatus('error', 'Nu am putut încărca Cloudflare Turnstile. Verifică conexiunea sau folosește formularul.');
+          setStatus('error', 'No se pudo cargar Cloudflare Turnstile. Comprueba la conexión o usa el formulario.');
         },
       });
     };

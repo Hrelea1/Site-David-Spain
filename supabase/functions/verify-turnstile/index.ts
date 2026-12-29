@@ -28,14 +28,14 @@ Deno.serve(async (req) => {
   }
 
   if (req.method !== 'POST') {
-    return jsonResponse(405, { ok: false, error: 'Metodă nepermisă.' });
+    return jsonResponse(405, { ok: false, error: 'Método no permitido.' });
   }
 
   const secret = String(Deno.env.get('TURNSTILE_SECRET_KEY') || '').trim();
   if (!secret) {
     return jsonResponse(500, {
       ok: false,
-      error: 'Configurație server incompletă (lipsește TURNSTILE_SECRET_KEY).',
+      error: 'Configuración del servidor incompleta (falta TURNSTILE_SECRET_KEY).',
     });
   }
 
@@ -43,12 +43,12 @@ Deno.serve(async (req) => {
   try {
     body = await req.json();
   } catch {
-    return jsonResponse(400, { ok: false, error: 'Corp JSON invalid.' });
+    return jsonResponse(400, { ok: false, error: 'Cuerpo JSON no válido.' });
   }
 
   const token = typeof body?.token === 'string' ? body.token.trim() : '';
   if (!token || token.length > 4096) {
-    return jsonResponse(400, { ok: false, error: 'Token Turnstile invalid sau lipsă.' });
+    return jsonResponse(400, { ok: false, error: 'Token Turnstile no válido o ausente.' });
   }
 
   const rawBookingUrl = String(Deno.env.get('BOOKING_URL') || '').trim();
@@ -75,7 +75,7 @@ Deno.serve(async (req) => {
   } catch {
     return jsonResponse(502, {
       ok: false,
-      error: 'Nu am putut contacta serverul Cloudflare Turnstile.',
+      error: 'No se pudo contactar con el servidor de Cloudflare Turnstile.',
     });
   }
 
@@ -83,7 +83,7 @@ Deno.serve(async (req) => {
   if (!result || result.success !== true) {
     return jsonResponse(403, {
       ok: false,
-      error: 'Verificarea de securitate a eșuat. Te rugăm să încerci din nou.',
+      error: 'La verificación de seguridad ha fallado. Por favor, inténtalo de nuevo.',
       codes: Array.isArray(result?.['error-codes']) ? result['error-codes'] : ['verify-failed'],
     });
   }
