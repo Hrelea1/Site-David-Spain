@@ -1044,7 +1044,7 @@
     dialog.addEventListener('close', stopSlotVideo);
   }
 
-  /* 4b. Portfolio Archive Filter Pills (portofoliu.html) */
+  /* 4b. Portfolio Archive Filter Pills (portafolio.html) */
   function initPortfolioFilters() {
     const bar = document.querySelector('[data-portfolio-filters]');
     const grid = document.querySelector('[data-portfolio-grid]');
@@ -1425,7 +1425,7 @@
     });
   }
 
-  /* 9. Interactive 4-Category Cards & Conditional Lead Getter Form (servicii.html) */
+  /* 9. Interactive 4-Category Cards & Conditional Lead Getter Form (servicios.html) */
   function initServicesCardsAndWizard() {
     const catalog = document.querySelector('[data-service-catalog]');
     const dialog = document.getElementById('contact-dialog');
@@ -2258,7 +2258,7 @@
         phone: result.cleaned.phone,
         plan: result.cleaned.plan,
         message,
-        source_page: window.location.pathname || '/servicii.html',
+        source_page: window.location.pathname || '/servicios.html',
         cta_source: sanitizeText(draft.cta_source || 'services-wizard', 80),
         utm_source: sessionCtx.utm_source,
         utm_medium: sessionCtx.utm_medium,
@@ -2489,7 +2489,7 @@
     });
   }
 
-  /* 12. Editorial Services 3-Category Tab Switcher (servicii.html) */
+  /* 12. Editorial Services 3-Category Tab Switcher (servicios.html) */
   function initServicesTabs() {
     const tabList = document.querySelector('[data-services-tabs]');
     if (!tabList) return;
