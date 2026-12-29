@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artículo</title>
+  <meta name="description"
+    content="Cómo trabajamos en HrlDEV: nuestro proceso completo, desde la consulta y la dirección visual hasta la programación personalizada, el lanzamiento y el mantenimiento." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="David Hrelea" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://hrldev.ro/blog-articol.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="HrlDEV" />
+  <meta property="og:title" content="Cómo trabajamos en HrlDEV: el proceso completo, de la idea al lanzamiento" />
+  <meta property="og:description"
+    content="Cómo trabajamos en HrlDEV: nuestro proceso completo, desde la consulta y la dirección visual hasta la programación personalizada, el lanzamiento y el mantenimiento." />
+  <meta property="og:url" content="https://hrldev.ro/blog-articol.html" />
+  <meta property="og:image" content="https://hrldev.ro/assets/starry-night.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="1014" />
+  <meta property="og:image:alt" content="El proceso creativo y técnico HrlDEV" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cómo trabajamos en HrlDEV: el proceso completo, de la idea al lanzamiento" />
+  <meta name="twitter:description"
+    content="Cómo trabajamos en HrlDEV: nuestro proceso completo, desde la consulta y la dirección visual hasta la programación personalizada, el lanzamiento y el mantenimiento." />
+  <meta name="twitter:image" content="https://hrldev.ro/assets/starry-night.jpg" />
+  <meta name="twitter:image:alt" content="El proceso creativo y técnico HrlDEV" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://hrldev.ro/blog-articol.html#article",
+        "headline": "Cómo trabajamos en HrlDEV: nuestro proceso, de la idea al producto final",
+        "description": "Cómo trabajamos en HrlDEV: nuestro proceso completo, desde la consulta y la dirección visual hasta la programación personalizada, el lanzamiento y el mantenimiento.",
+        "url": "https://hrldev.ro/blog-articol.html",
+        "inLanguage": "es",
+        "author": {
+          "@type": "Person",
+          "name": "David Hrelea"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "HrlDEV",
+          "url": "https://hrldev.ro/"
+        },
+        "image": "https://hrldev.ro/assets/starry-night.jpg"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://hrldev.ro/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hrldev.ro/blog.html" },
+          { "@type": "ListItem", "position": 3, "name": "Artículo", "item": "https://hrldev.ro/blog-articol.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/clear%20glasses.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body class="page-blog-article">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="HrlDEV, Página principal">
+        <img class="brand__mascot" src="assets/clear%20glasses.svg" alt="Logo HrlDEV" width="44" height="43" />
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav"
+        aria-label="Abrir el menú">
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <div class="site-nav__group site-nav__group--left">
+          <a class="nav-link" href="portofoliu.html">Portafolio</a>
+          <a class="nav-link" href="servicii.html">Servicios</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+        </div>
+        <div class="site-nav__group site-nav__group--right">
+          <a class="nav-link" href="faq.html">FAQs</a>
+          <a class="nav-link" href="despre-noi.html">Sobre nosotros</a>
+          <button class="nav-link nav-link--btn" type="button" data-open-contact data-plan="general"
+            data-cta-source="header-blog-article" data-track="cta_click" data-track-label="Header Contact">
+            Contacto
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Pure White Editorial Blog Article Template (Standardized 40vh cover + 75vw article + 125vh raw media) -->
+    <section class="curtain-section curtain-sheet--white rfth-article-page" id="articol" data-curtain
+      data-nav-bg="#ffffff" data-nav-theme="light" aria-labelledby="article-title">
+      <!-- Top Cover Image: 40% viewport height cu filtru tint -->
+      <div class="rfth-article-cover" data-nav-bg="transparent" data-nav-theme="dark">
+        <picture>
+          <source srcset="assets/starry-night.webp" type="image/webp" />
+          <img class="rfth-article-cover__img" src="assets/starry-night.jpg" alt="El proceso creativo y técnico HrlDEV"
+            width="1280" height="1014" decoding="async" />
+        </picture>
+      </div>
+
+      <div class="rfth-article-container">
+        <article class="rfth-article">
+          <header class="rfth-article-header" data-reveal>
+            <h1 id="article-title" class="rfth-article-title">Cómo trabajamos en HrlDEV: nuestro proceso, de la idea al producto final</h1>
+            <h3 class="rfth-article-author">David Hrelea</h3>
+          </header>
+
+          <div class="rfth-article-columns" data-reveal style="--reveal-delay: 50ms">
+            <div class="rfth-article-col">
+              <h2 class="rfth-article-subhead">Consulta, objetivos y estructura</h2>
+              <p>
+                Cada proyecto comienza con una conversación práctica sobre tu negocio, el público objetivo y el resultado concreto que
+                buscas. No empezamos directamente por los colores o los efectos visuales, sino que aclaramos primero qué debe
+                entender el visitante en los primeros segundos y cuál es la acción principal que deseamos que realice.
+              </p>
+              <p>
+                A partir de esta conversación construimos la arquitectura de la información, la estructura de las páginas, los entregables exactos
+                y un calendario realista de ejecución, de modo que cada etapa sea transparente de principio a
+                fin.
+              </p>
+
+              <h2 class="rfth-article-subhead">Dirección visual y diseño UI/UX</h2>
+              <p>
+                Una vez establecida la estructura, pasamos a la identidad visual y al prototipado de las pantallas. Elegimos el sistema
+                tipográfico, la paleta de colores, el ritmo de las secciones y la jerarquía de los elementos para ordenador y móvil, sin
+                plantillas recicladas que hagan que las marcas se vean iguales.
+              </p>
+              <p>
+                Validamos juntos cada pantalla importante antes de escribir el código final, ajustando los detalles de legibilidad,
+                contraste y flujo hasta que la interfaz refleje exactamente la personalidad de tu negocio.
+              </p>
+            </div>
+
+            <div class="rfth-article-col">
+              <h2 class="rfth-article-subhead">Programación 100% personalizada y rendimiento</h2>
+              <p>
+                Implementamos cada página desde cero en HTML, CSS y JavaScript limpio, optimizado para una alta velocidad de
+                carga, puntuaciones sólidas en Core Web Vitals e indexación SEO técnica. Comprimimos los recursos multimedia, evitamos
+                dependencias innecesarias y probamos cuidadosamente la experiencia en dispositivos móviles.
+              </p>
+              <p>
+                Cuando el proyecto requiere funcionalidades avanzadas, conectamos formularios seguros con protección anti-bot,
+                calendarios de citas, bases de datos dedicadas, integraciones API o automatizaciones que eliminan el trabajo
+                manual repetitivo.
+              </p>
+
+              <h2 class="rfth-article-subhead">Lanzamiento, mantenimiento y nuestros proyectos</h2>
+              <p>
+                Antes de la publicación verificamos todos los enlaces, los formularios, el certificado SSL, el dominio y los metadatos SEO.
+                Después del lanzamiento recibes el 100% de la propiedad sobre el código fuente y todos los activos digitales, además de la opción
+                de mantenimiento técnico continuo para copias de seguridad, monitorización y ampliaciones futuras.
+              </p>
+              <p>
+                En este momento tenemos 4 proyectos finalizados y 4 clientes felices con nuestros servicios, y en paralelo
+                trabajamos activamente también en nuestros propios proyectos, donde probamos constantemente nuevas ideas de diseño, rendimiento y
+                productos digitales.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer" data-nav-bg="transparent" data-nav-theme="light">
+    <div class="footer-landscape">
+      <picture>
+        <source srcset="assets/footer-clouds.webp" type="image/webp" />
+        <img class="footer-landscape__clouds-img" src="assets/footer-clouds.png" alt="Nubes atmosféricas en el cielo" width="960"
+          height="480" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <nav class="footer-arch-nav" aria-label="Navegación del pie de página">
+        <a class="footer-arch-link footer-arch-link--1" href="index.html">Inicio</a>
+        <a class="footer-arch-link footer-arch-link--2" href="despre-noi.html">Sobre nosotros</a>
+        <a class="footer-arch-link footer-arch-link--3" href="servicii.html">Servicios</a>
+        <a class="footer-arch-link footer-arch-link--4" href="portofoliu.html">Portafolio</a>
+        <a class="footer-arch-link footer-arch-link--5" href="blog.html">Blog</a>
+        <a class="footer-arch-link footer-arch-link--6" href="#contact-dialog" data-open-contact data-plan="general"
+          data-cta-source="footer-arch-contact">Contacto</a>
+      </nav>
+
+      <p class="footer-landscape__wordmark" aria-label="© hrlDEV">
+        <span class="footer-landscape__copyright" aria-hidden="true">&copy;</span><span>hrlDEV</span>
+      </p>
+
+      <picture>
+        <source srcset="assets/serFooter.webp" type="image/webp" />
+        <img class="footer-landscape__hill-img" src="assets/serFooter.png" alt="Paisaje de colinas HrlDEV" width="1800"
+          height="1200" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <button class="footer-scroll-top" type="button" data-scroll-top aria-label="Volver arriba">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <span>Arriba</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Shared Native <dialog> Lead Capture Modal -->
+  <dialog id="contact-dialog" class="modal" aria-labelledby="contact-dialog-title">
+    <div class="modal__header">
+      <div>
+        <h2 id="contact-dialog-title" class="modal__title">Hablemos de tu proyecto</h2>
+        <p class="modal__subtitle">Rellena el formulario y volveremos con una propuesta clara.</p>
+      </div>
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar la ventana">&times;</button>
+    </div>
+    <div class="modal__body">
+      <form id="lead-form" class="lead-form" novalidate>
+        <input type="hidden" id="lead-cta-source" name="cta_source" value="contact" />
+        <div class="honeypot" aria-hidden="true">
+          <label for="lead-company-url">Sitio web</label>
+          <input type="text" id="lead-company-url" name="company_url" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form-field">
+          <label for="lead-name">Nombre completo *</label>
+          <input type="text" id="lead-name" name="name" required autocomplete="name" aria-describedby="err-name" />
+          <span class="field-error" id="err-name" data-error-for="name"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-email">Correo electrónico *</label>
+          <input type="email" id="lead-email" name="email" required autocomplete="email" aria-describedby="err-email" />
+          <span class="field-error" id="err-email" data-error-for="email"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-phone">Teléfono (opcional)</label>
+          <input type="tel" id="lead-phone" name="phone" autocomplete="tel" aria-describedby="err-phone" />
+          <span class="field-error" id="err-phone" data-error-for="phone"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-plan">Paquete / asunto</label>
+          <select id="lead-plan" name="plan">
+            <option value="general">Pregunta general</option>
+            <option value="consultatie">Consulta gratuita</option>
+            <option value="pagina-prezentare">Página de presentación (890 RON)</option>
+            <option value="site-corporate">Sitio Corporativo (2500 RON)</option>
+            <option value="aplicatie-web">Aplicación Web (Precio personalizado)</option>
+            <option value="suport">Soporte técnico</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-message">Sobre el proyecto *</label>
+          <textarea id="lead-message" name="message" required
+            placeholder="Cuéntanos brevemente qué deseas construir..." aria-describedby="err-message"></textarea>
+          <span class="field-error" id="err-message" data-error-for="message"></span>
+        </div>
+
+        <div id="lead-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <button id="lead-submit" class="btn btn-primary" type="submit">Enviar solicitud</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+
+</html>

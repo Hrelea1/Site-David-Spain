@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HrlDEV</title>
+  <meta name="description"
+    content="Descubre el proceso HrlDEV, desde la consulta y el diseño hasta la programación personalizada, el mantenimiento y el soporte técnico." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="HrlDEV Studio" />
+  <meta name="theme-color" content="#0b152e" />
+  <link rel="canonical" href="https://hrldev.ro/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="HrlDEV" />
+  <meta property="og:title" content="HrlDEV, Páginas Web Personalizadas, Diseño UI/UX &amp; Automatizaciones" />
+  <meta property="og:description"
+    content="Descubre el proceso HrlDEV, desde la consulta y el diseño hasta la programación personalizada, el mantenimiento y el soporte técnico." />
+  <meta property="og:url" content="https://hrldev.ro/" />
+  <meta property="og:image" content="https://hrldev.ro/assets/starry-night.jpg" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="1014" />
+  <meta property="og:image:alt" content="HrlDEV Studio, Diseño y desarrollo web personalizado" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HrlDEV, Páginas Web Personalizadas, Diseño UI/UX &amp; Automatizaciones" />
+  <meta name="twitter:description"
+    content="Descubre el proceso HrlDEV, desde la consulta y el diseño hasta la programación personalizada, el mantenimiento y el soporte técnico." />
+  <meta name="twitter:image" content="https://hrldev.ro/assets/starry-night.jpg" />
+  <meta name="twitter:image:alt" content="HrlDEV Studio, Diseño y desarrollo web personalizado" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://hrldev.ro/#organization",
+        "name": "HrlDEV",
+        "alternateName": "HrlDEV Studio",
+        "url": "https://hrldev.ro/",
+        "logo": "https://hrldev.ro/assets/clear%20glasses.svg",
+        "email": "contact@hrldev.ro",
+        "areaServed": "RO"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://hrldev.ro/#website",
+        "url": "https://hrldev.ro/",
+        "name": "HrlDEV",
+        "inLanguage": "es",
+        "publisher": { "@id": "https://hrldev.ro/#organization" }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/clear%20glasses.svg" />
+  <!-- ponytail: Google Fonts Inter with display=swap; upgrade path: self-host subsetted WOFF2 in assets/fonts/ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="hero-wave.js" defer></script>
+</head>
+
+<body class="page-home">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Shared SVG symbols (reused across all pricing checkmarks — zero duplicate icon files) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="currentColor" fill-opacity="0.1" />
+      <path d="M8 12.5l2.6 2.6L16.5 9.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+  </svg>
+
+  <!-- ponytail: static header/footer/modal duplicated across 4 HTML files for zero FOUC and file:// support;
+       upgrade path: introduce a minimal SSG or partial include script if page count exceeds ~6-8. -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="HrlDEV, Página principal">
+        <img class="brand__mascot" src="assets/clear%20glasses.svg" alt="Logo HrlDEV" width="44" height="43" />
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav"
+        aria-label="Abrir el menú">
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <div class="site-nav__group site-nav__group--left">
+          <a class="nav-link" href="portofoliu.html">Portafolio</a>
+          <a class="nav-link" href="servicii.html">Servicios</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+        </div>
+        <div class="site-nav__group site-nav__group--right">
+          <a class="nav-link" href="faq.html">FAQs</a>
+          <a class="nav-link" href="despre-noi.html">Sobre nosotros</a>
+          <button class="nav-link nav-link--btn" type="button" data-open-contact data-plan="general"
+            data-cta-source="header-home" data-track="cta_click" data-track-label="Header Contact">
+            Contacto
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Curtain 1: Full-Page Starry Night Hero + Scroll Cue -->
+    <section class="hero curtain-section" data-curtain data-nav-bg="transparent" data-nav-theme="dark"
+      aria-labelledby="hero-title">
+      <div class="hero-painting-reveal" data-hero-reveal aria-hidden="true">
+        <picture>
+          <source srcset="assets/starry-night.webp" type="image/webp" />
+          <img class="hero-painting-reveal__img" src="assets/starry-night.jpg"
+            alt="La noche estrellada de Vincent van Gogh (1889)" width="1280" height="1014" loading="lazy"
+            decoding="async" fetchpriority="low" />
+        </picture>
+      </div>
+      <canvas class="hero-wave-canvas" data-hero-wave="starry-night" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero__content hero__content--centered" data-reveal>
+          <div class="hero__text">
+            <h1 id="hero-title" class="display-h1">¿Necesitas una página web?</h1>
+            <p class="lead-lg hero__lead">
+              Descubre nuestro proceso, desde la consulta y el diseño hasta la programación, el mantenimiento y el soporte técnico
+            </p>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="servicii.html" data-track="cta_click"
+              data-track-label="Hero Vezi servicii">
+              Ver servicios
+            </a>
+            <a class="btn btn-secondary" href="blog-articol.html" data-track="cta_click"
+              data-track-label="Hero Descopera procesul">
+              Descubre el proceso
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero-scroll-cue" href="#despre-noi" aria-label="Desplázate hacia el contenido">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+    <!-- Curtain 2: Compact White Editorial Manifesto -->
+    <section class="curtain-section curtain-sheet--white curtain-sheet--center rfth-manifesto" id="despre-noi"
+      data-curtain data-nav-bg="#ffffff" data-nav-theme="light" aria-labelledby="intro-title">
+      <div class="container rfth-manifesto__inner" data-expandable-copy data-reveal>
+        <h2 id="intro-title" class="rfth-heading">Qué es una página web</h2>
+        <p class="rfth-serif-copy" data-expand-short>
+          Una página web es el representante de tu negocio en el entorno en línea; no es solo una herramienta de marketing, sino una
+          parte esencial de la identidad de la empresa. Esta puede cumplir muchas funciones
+        </p>
+        <p id="intro-full-copy" class="rfth-serif-copy rfth-serif-copy--wide rfth-serif-copy--full" data-expand-full
+          hidden>
+          Una página web es el representante de tu negocio en el entorno en línea; no es solo una herramienta de marketing, sino una
+          parte esencial de la identidad de la empresa. Esta puede cumplir muchas funciones: desde la presentación de servicios
+          y ofertas o la venta de productos, hasta procesos detrás de escena, como la gestión
+          del inventario, los sistemas de administración de clientes y las automatizaciones complejas. Sean cuales sean tus necesidades, una
+          página web siempre ha demostrado ser útil para acercar la atención de los clientes, ya que las estadísticas muestran
+          que esta aumenta la visibilidad en un 300% en los primeros 6 a 12 meses. En este momento, el 62% de los
+          negocios en Rumanía ya tienen un sitio web.
+        </p>
+        <button class="rfth-link rfth-link--btn" type="button" data-expand-toggle data-label-more="Leer más"
+          data-label-less="Mostrar menos" aria-expanded="false" aria-controls="intro-full-copy" data-track="cta_click"
+          data-track-label="Intro Citeste mai mult">
+          Leer más
+        </button>
+      </div>
+    </section>
+
+    <!-- Curtain 3: Full-Screen Ambient Studio Video -->
+    <section class="curtain-section curtain-sheet--black rfth-video-curtain" data-curtain data-nav-bg="#000000"
+      data-nav-theme="dark" aria-label="Presentación en vídeo HrlDEV">
+      <video class="rfth-video-curtain__media" autoplay muted loop playsinline preload="none"
+        poster="assets/david-poster.jpg" data-ambient-video>
+        <source src="assets/david.mp4" type="video/mp4" />
+      </video>
+    </section>
+
+    <!-- Curtain 4: Dark Featured Projects Asymmetric Showcase (#portofoliu) -->
+    <section class="curtain-section curtain-sheet--black rfth-projects" id="portofoliu" data-curtain
+      data-nav-bg="#000000" data-nav-theme="dark" aria-labelledby="projects-title">
+      <div class="container rfth-projects__inner">
+        <header class="rfth-projects__head" data-reveal>
+          <h2 id="projects-title" class="rfth-heading rfth-heading--light">Proyectos seleccionados</h2>
+        </header>
+
+        <div class="rfth-featured-layout">
+          <!-- Row 1: 3 Equal Columns -->
+          <div class="rfth-featured-row rfth-featured-row--three">
+            <article class="rfth-project-card" data-reveal>
+              <button class="rfth-project-card__media" type="button" data-lightbox-open
+                data-lightbox-title="STAND ON YOUR OWN"
+                data-lightbox-desc="Retrato de semitono rojo y negro con tipografía circular para la serie editorial 2026."
+                data-lightbox-asset="assets/portfolio/06-halftone-quote.jpg"
+                aria-label="Previsualiza el proyecto STAND ON YOUR OWN">
+                <picture>
+                  <source srcset="assets/portfolio/06-halftone-quote.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/06-halftone-quote.jpg"
+                    alt="Póster STAND ON YOUR OWN, retrato de semitono rojo y negro y tipografía circular" width="900"
+                    height="1273" loading="lazy" decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">STAND ON YOUR OWN</h3>
+                <p class="rfth-project-card__desc">Retrato de semitono rojo y negro con tipografía circular para la serie
+                  editorial 2026.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Arte &amp; Exposiciones</li>
+                  <li class="rfth-tag">Editorial</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="rfth-project-card" data-reveal style="--reveal-delay: 80ms">
+              <button class="rfth-project-card__media" type="button" data-lightbox-open
+                data-lightbox-title="FESTIVAL DE ARTE"
+                data-lightbox-desc="Serigrafía de semitono azul ultramar y composición rítmica para festivales."
+                data-lightbox-asset="assets/portfolio/09-art-festival.jpg"
+                aria-label="Previsualiza el proyecto FESTIVAL DE ARTE">
+                <picture>
+                  <source srcset="assets/portfolio/09-art-festival.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/09-art-festival.jpg"
+                    alt="Póster FESTIVAL DE ARTE, serigrafía de semitono azul ultramar" width="900" height="1273"
+                    loading="lazy" decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">FESTIVAL DE ARTE</h3>
+                <p class="rfth-project-card__desc">Serigrafía de semitono azul ultramar y composición rítmica para
+                  festivales.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Arte &amp; Exposiciones</li>
+                  <li class="rfth-tag">Branding</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="rfth-project-card" data-reveal style="--reveal-delay: 160ms">
+              <button class="rfth-project-card__media" type="button" data-lightbox-open
+                data-lightbox-title="EXIT · EXPOSICIÓN 14/12"
+                data-lightbox-desc="Cartel de exposición de arte contemporáneo sobre fondo antracita con acentos ocre."
+                data-lightbox-asset="assets/portfolio/11-contemporary-exhibition.jpg"
+                aria-label="Previsualiza el proyecto EXIT EXPOSICIÓN 14/12">
+                <picture>
+                  <source srcset="assets/portfolio/11-contemporary-exhibition.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/11-contemporary-exhibition.jpg"
+                    alt="Póster EXIT Exposición de arte contemporáneo sobre fondo antracita" width="900" height="1273"
+                    loading="lazy" decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">EXIT · EXPOSICIÓN 14/12</h3>
+                <p class="rfth-project-card__desc">Cartel de exposición de arte contemporáneo sobre fondo antracita con acentos
+                  ocre.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Arte &amp; Exposiciones</li>
+                  <li class="rfth-tag">Branding</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Row 2: Wide Feature (2fr) + Live Reel (1fr) -->
+          <div class="rfth-featured-row rfth-featured-row--wide-left">
+            <article class="rfth-project-card rfth-project-card--wide" data-reveal>
+              <button class="rfth-project-card__media rfth-project-card__media--paper" type="button" data-lightbox-open
+                data-lightbox-title="HI! HRLDEV STUDIO"
+                data-lightbox-desc="Manifiesto gráfico de agencia creativa: tipografía masiva y duotono rojo y negro."
+                data-lightbox-asset="assets/portfolio/05-agency-intro.jpg"
+                aria-label="Previsualiza el proyecto HI! HRLDEV STUDIO">
+                <picture>
+                  <source srcset="assets/portfolio/05-agency-intro.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/05-agency-intro.jpg"
+                    alt="Póster HI! HRLDEV STUDIO, manifiesto gráfico de agencia creativa" width="900" height="1273"
+                    loading="lazy" decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">HI! HRLDEV STUDIO</h3>
+                <p class="rfth-project-card__desc">Manifiesto gráfico de agencia creativa: tipografía masiva y duotono
+                  rojo y negro.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Branding</li>
+                  <li class="rfth-tag">Editorial</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="rfth-project-card" data-reveal style="--reveal-delay: 80ms">
+              <button class="rfth-project-card__media" type="button" data-lightbox-open
+                data-lightbox-title="BY HRLDEV · RETRO REEL"
+                data-lightbox-desc="Motion reel editorial con introducción CRT retro y transición de moda en la naturaleza."
+                data-lightbox-asset="assets/portfolio/24-retro-behind-the-scenes.mp4"
+                aria-label="Previsualiza el proyecto de vídeo BY HRLDEV RETRO REEL">
+                <video class="rfth-project-card__video" autoplay muted loop playsinline preload="none"
+                  poster="assets/portfolio/24-retro-behind-the-scenes-poster.jpg" data-ambient-video>
+                  <source src="assets/portfolio/24-retro-behind-the-scenes.mp4" type="video/mp4" />
+                </video>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">BY HRLDEV · RETRO REEL</h3>
+                <p class="rfth-project-card__desc">Motion reel editorial con introducción CRT retro y transición de moda
+                  en la naturaleza.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Social &amp; Motion</li>
+                  <li class="rfth-tag">Moda</li>
+                  <li class="rfth-tag">Branding</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <!-- Row 3: Tall Feature (1fr) + Wide Poster Showcase (2fr) -->
+          <div class="rfth-featured-row rfth-featured-row--wide-right">
+            <article class="rfth-project-card" data-reveal>
+              <button class="rfth-project-card__media" type="button" data-lightbox-open
+                data-lightbox-title="TOMATO PRINT"
+                data-lightbox-desc="Ilustración artesanal con textura de pastel y marco gráfico para bistrós."
+                data-lightbox-asset="assets/portfolio/19-tomato-poster.jpg"
+                aria-label="Previsualiza el proyecto TOMATO PRINT">
+                <picture>
+                  <source srcset="assets/portfolio/19-tomato-poster.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/19-tomato-poster.jpg"
+                    alt="Póster ilustrado TOMATO PRINT en pastel rojo y verde" width="900" height="1273" loading="lazy"
+                    decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">TOMATO PRINT</h3>
+                <p class="rfth-project-card__desc">Ilustración artesanal con textura de pastel y marco gráfico para
+                  bistrós.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Hospitality</li>
+                  <li class="rfth-tag">Arte &amp; Exposiciones</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="rfth-project-card rfth-project-card--wide" data-reveal style="--reveal-delay: 80ms">
+              <button class="rfth-project-card__media rfth-project-card__media--paper rfth-project-card__media--stone"
+                type="button" data-lightbox-open data-lightbox-title="SURREAL · 2026"
+                data-lightbox-desc="Póster de película con silueta gráfica dinámica y tipografía bold suiza."
+                data-lightbox-asset="assets/portfolio/17-surreal-movie.jpg"
+                aria-label="Previsualiza el proyecto SURREAL 2026">
+                <picture>
+                  <source srcset="assets/portfolio/17-surreal-movie.webp" type="image/webp" />
+                  <img class="rfth-project-card__img" src="assets/portfolio/17-surreal-movie.jpg"
+                    alt="Póster de película SURREAL 2026 con silueta monocroma" width="900" height="1273" loading="lazy"
+                    decoding="async" />
+                </picture>
+              </button>
+              <div class="rfth-project-card__body">
+                <h3 class="rfth-project-card__title">SURREAL · 2026</h3>
+                <p class="rfth-project-card__desc">Póster de película con silueta gráfica dinámica y tipografía bold
+                  suiza.</p>
+                <ul class="rfth-tags" aria-label="Etiquetas del proyecto">
+                  <li class="rfth-tag">Editorial &amp; Cine</li>
+                  <li class="rfth-tag">Branding</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <footer class="rfth-projects__foot" data-reveal>
+          <a class="rfth-link rfth-link--light" href="portofoliu.html" data-track="cta_click"
+            data-track-label="Projects Vezi mai multe proiecte">
+            Ver más proyectos
+          </a>
+        </footer>
+      </div>
+    </section>
+
+    <!-- Curtain 5: Full-Bleed Showcase #1 (snippets/Vero/index.html) -->
+    <section class="showcase-project curtain-section" data-curtain data-showcase-project="project-1"
+      aria-label="Sidor Recovery &amp; Wellness, Previsualización interactiva">
+      <div class="showcase-stage" data-nav-bg="#2940ff" data-nav-theme="dark">
+        <div class="showcase-shell" data-showcase-shell>
+          <iframe class="showcase-frame" src="snippets/Vero/index.html"
+            title="Sidor Recovery &amp; Wellness, Previsualización interactiva" sandbox="allow-scripts allow-forms"
+            loading="lazy"></iframe>
+          <button class="showcase-shield" type="button" data-showcase-unlock
+            aria-label="Haz clic para interactuar con Sidor Recovery &amp; Wellness">
+            <span class="showcase-shield__touch-hint">Haz clic para interactuar</span>
+          </button>
+          <div class="showcase-cursor" data-showcase-cursor aria-hidden="true">Haz clic para interactuar</div>
+        </div>
+
+        <p class="showcase-exit-hint" data-showcase-exit-hint aria-live="polite">
+          Toca fuera del marco o pulsa Esc para salir
+        </p>
+      </div>
+
+      <div class="showcase-info" data-nav-bg="#ffffff" data-nav-theme="light">
+        <div class="container showcase-info__inner">
+          <p class="showcase-info__credit">HrlDEV Studio</p>
+          <div class="showcase-info__content">
+            <div class="showcase-info__meta">
+              <div><span>Fecha</span><strong>14 de febrero de 2026</strong></div>
+              <div><span>Estudio</span><strong>HrlDEV Studio</strong></div>
+            </div>
+            <h2 class="showcase-info__title">Sidor Recovery &amp; Wellness</h2>
+            <p class="showcase-info__desc">
+              Clínica de recuperación médica, remodelación corporal y bienestar de Sînmartin, Oradea, con páginas dedicadas
+              para servicios, equipo, alojamiento y citas.
+            </p>
+            <p class="showcase-info__credits">Créditos: <a href="despre-noi.html">HrlDEV Studio</a></p>
+            <ul class="showcase-info__tags" aria-label="Etiquetas del proyecto">
+              <li class="showcase-info__tag">Diseño Web</li>
+              <li class="showcase-info__tag">Multipágina</li>
+              <li class="showcase-info__tag">Wellness</li>
+            </ul>
+          </div>
+          <div class="showcase-info__actions">
+            <a class="showcase-info__circle-btn" href="snippets/Vero/index.html" target="_blank"
+              rel="noopener noreferrer" aria-label="Abrir Sidor Recovery &amp; Wellness en una ventana nueva">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <button class="showcase-info__circle-btn" type="button" data-showcase-focus
+              aria-label="Volver a la previsualización de Sidor Recovery &amp; Wellness">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curtain 6: Full-Bleed Showcase #2 (snippets/Parrdone-main/index.html) -->
+    <section class="showcase-project curtain-section" data-curtain data-showcase-project="project-2"
+      aria-label="ParrDone, Previsualización interactiva">
+      <div class="showcase-stage" data-nav-bg="#e62b1e" data-nav-theme="dark">
+        <div class="showcase-shell" data-showcase-shell>
+          <iframe class="showcase-frame" src="snippets/Parrdone-main/index.html"
+            title="ParrDone, Previsualización interactiva" sandbox="allow-scripts allow-forms" loading="lazy"></iframe>
+          <button class="showcase-shield" type="button" data-showcase-unlock
+            aria-label="Haz clic para interactuar con ParrDone">
+            <span class="showcase-shield__touch-hint">Haz clic para interactuar</span>
+          </button>
+          <div class="showcase-cursor" data-showcase-cursor aria-hidden="true">Haz clic para interactuar</div>
+        </div>
+
+        <p class="showcase-exit-hint" data-showcase-exit-hint aria-live="polite">
+          Toca fuera del marco o pulsa Esc para salir
+        </p>
+      </div>
+
+      <div class="showcase-info" data-nav-bg="#ffffff" data-nav-theme="light">
+        <div class="container showcase-info__inner">
+          <p class="showcase-info__credit">HrlDEV Studio</p>
+          <div class="showcase-info__content">
+            <div class="showcase-info__meta">
+              <div><span>Fecha</span><strong>28 de marzo de 2026</strong></div>
+              <div><span>Estudio</span><strong>HrlDEV Studio</strong></div>
+            </div>
+            <h2 class="showcase-info__title">ParrDone</h2>
+            <p class="showcase-info__desc">
+              Showcase editorial vanguardista para una marca de moda de Craiova, con cursor personalizado, perchero
+              interactivo de colección, galería y blog.
+            </p>
+            <p class="showcase-info__credits">Créditos: <a href="despre-noi.html">HrlDEV Studio</a></p>
+            <ul class="showcase-info__tags" aria-label="Etiquetas del proyecto">
+              <li class="showcase-info__tag">Editorial de Moda</li>
+              <li class="showcase-info__tag">Interactivo</li>
+              <li class="showcase-info__tag">Showroom</li>
+            </ul>
+          </div>
+          <div class="showcase-info__actions">
+            <a class="showcase-info__circle-btn" href="snippets/Parrdone-main/index.html" target="_blank"
+              rel="noopener noreferrer" aria-label="Abrir ParrDone en una ventana nueva">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <button class="showcase-info__circle-btn" type="button" data-showcase-focus
+              aria-label="Volver a la previsualización de ParrDone">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curtain 7: Compact White Services Manifesto -->
+    <section class="curtain-section curtain-sheet--white curtain-sheet--center rfth-manifesto" id="servicii"
+      data-curtain data-nav-bg="#ffffff" data-nav-theme="light" aria-labelledby="services-manifesto-title">
+      <div class="container rfth-manifesto__inner" data-reveal>
+        <h2 id="services-manifesto-title" class="rfth-heading">Diseño + Desarrollo + Automatizaciones</h2>
+        <p class="rfth-serif-copy rfth-serif-copy--wide">
+          Desde la identidad visual y la arquitectura UI/UX hasta el desarrollo personalizado, las integraciones CRM, el alojamiento y el soporte
+          técnico, construimos sistemas digitales completos en un solo lugar. Todos los activos desarrollados y el código fuente te
+          pertenecen al 100%, sin dependencias ocultas.
+        </p>
+        <a class="rfth-link" href="servicii.html" data-track="cta_click"
+          data-track-label="Manifesto Serviciile noastre">
+          Nuestros servicios
+        </a>
+      </div>
+    </section>
+
+    <!-- Curtain 8: Dark Editorial Pricing (#tarife) -->
+    <section class="curtain-section curtain-sheet--black rfth-pricing" id="tarife" data-curtain data-nav-bg="#000000"
+      data-nav-theme="dark" aria-labelledby="pricing-title">
+      <div class="rfth-pricing__head">
+        <div class="container">
+          <h2 id="pricing-title" class="rfth-heading rfth-heading--light" data-reveal>Paquetes y tarifas</h2>
+        </div>
+      </div>
+
+      <div class="pricing-section" aria-label="Paquetes y tarifas">
+        <div class="container">
+          <div class="pricing-grid">
+            <article class="pricing-card" data-reveal>
+              <div class="pricing-card__head">
+                <h3 class="pricing-card__name">Página de presentación</h3>
+                <p class="pricing-card__sub">Ideal para autónomos y pequeños negocios</p>
+              </div>
+              <p class="pricing-card__price">890 RON</p>
+              <ul class="feature-list">
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Diseño moderno tipo One-Page (Landing Page)</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Optimización completa para móvil y tableta</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Alta velocidad de carga</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Formulario de contacto y enlaces a redes sociales</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Configuración de dominio, alojamiento y certificado SSL</span></li>
+              </ul>
+              <button class="btn btn-secondary pricing-card__cta" type="button" data-book-meeting
+                data-plan="pagina-prezentare" data-service-title="Página de presentación (890 RON)"
+                data-cta-source="pricing-onepage" data-track="pricing_select"
+                data-track-label="Pagina de prezentare">
+                Programa una llamada
+              </button>
+            </article>
+
+            <article class="pricing-card" data-reveal style="--reveal-delay: 80ms">
+              <div class="pricing-card__head">
+                <h3 class="pricing-card__name">Sitio Corporativo</h3>
+                <p class="pricing-card__sub">Para negocios con una presencia sólida en el mercado</p>
+              </div>
+              <p class="pricing-card__price">2500 RON</p>
+              <ul class="feature-list">
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Todo lo que incluye el paquete básico</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Hasta 5 páginas personalizadas</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Optimización SEO técnica</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Integración con Google Analytics, mapa interactivo</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>30 días de soporte técnico gratuito</span></li>
+              </ul>
+              <button class="btn btn-primary pricing-card__cta" type="button" data-book-meeting
+                data-plan="site-corporate" data-service-title="Sitio Corporativo (2500 RON)"
+                data-cta-source="pricing-corporate" data-track="pricing_select"
+                data-track-label="Site Corporate">
+                Programa una llamada
+              </button>
+            </article>
+
+            <article class="pricing-card" data-reveal style="--reveal-delay: 160ms">
+              <div class="pricing-card__head">
+                <h3 class="pricing-card__name">Aplicación Web</h3>
+                <p class="pricing-card__sub">Para plataformas SaaS, sistemas internos y funcionalidades complejas</p>
+              </div>
+              <p class="pricing-card__price pricing-card__price--custom">Precio personalizado</p>
+              <ul class="feature-list">
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Arquitectura e interfaz UI/UX desarrolladas 100% desde cero</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Sistema de cuentas, autenticación, roles y permisos dedicados</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Base de datos personalizada y paneles interactivos en tiempo real</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Integraciones API avanzadas (pagos, facturación, CRM, automatizaciones)</span></li>
+                <li class="feature-list__item"><svg class="feature-list__icon" aria-hidden="true">
+                    <use href="#icon-check" />
+                  </svg><span>Seguridad avanzada, copias de seguridad automáticas diarias y arquitectura escalable</span></li>
+              </ul>
+              <button class="btn btn-secondary pricing-card__cta" type="button" data-book-meeting
+                data-plan="aplicatie-web" data-service-title="Aplicación Web (Precio personalizado)"
+                data-cta-source="pricing-webapp" data-track="pricing_select"
+                data-track-label="Aplicatie Web">
+                Programa una llamada
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer" data-nav-bg="transparent" data-nav-theme="light">
+    <div class="footer-landscape">
+      <picture>
+        <source srcset="assets/footer-clouds.webp" type="image/webp" />
+        <img class="footer-landscape__clouds-img" src="assets/footer-clouds.png" alt="Nubes atmosféricas en el cielo" width="960"
+          height="480" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <nav class="footer-arch-nav" aria-label="Navegación del pie de página">
+        <a class="footer-arch-link footer-arch-link--1" href="index.html">Inicio</a>
+        <a class="footer-arch-link footer-arch-link--2" href="despre-noi.html">Sobre nosotros</a>
+        <a class="footer-arch-link footer-arch-link--3" href="servicii.html">Servicios</a>
+        <a class="footer-arch-link footer-arch-link--4" href="portofoliu.html">Portafolio</a>
+        <a class="footer-arch-link footer-arch-link--5" href="blog.html">Blog</a>
+        <a class="footer-arch-link footer-arch-link--6" href="#contact-dialog" data-open-contact data-plan="general"
+          data-cta-source="footer-arch-contact">Contacto</a>
+      </nav>
+
+      <p class="footer-landscape__wordmark" aria-label="© hrlDEV">
+        <span class="footer-landscape__copyright" aria-hidden="true">&copy;</span><span>hrlDEV</span>
+      </p>
+
+      <picture>
+        <source srcset="assets/serFooter.webp" type="image/webp" />
+        <img class="footer-landscape__hill-img" src="assets/serFooter.png" alt="Paisaje de colinas HrlDEV" width="1800"
+          height="1200" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <button class="footer-scroll-top" type="button" data-scroll-top aria-label="Volver arriba">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <span>Arriba</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Shared Native <dialog> Lead Capture Modal -->
+  <dialog id="contact-dialog" class="modal" aria-labelledby="contact-dialog-title">
+    <div class="modal__header">
+      <div>
+        <h2 id="contact-dialog-title" class="modal__title">Hablemos de tu proyecto</h2>
+        <p class="modal__subtitle">Rellena el formulario y volveremos con una propuesta clara.</p>
+      </div>
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar la ventana">&times;</button>
+    </div>
+    <div class="modal__body">
+      <form id="lead-form" class="lead-form" novalidate>
+        <input type="hidden" id="lead-cta-source" name="cta_source" value="contact" />
+        <div class="honeypot" aria-hidden="true">
+          <label for="lead-company-url">Sitio web</label>
+          <input type="text" id="lead-company-url" name="company_url" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form-field">
+          <label for="lead-name">Nombre completo *</label>
+          <input type="text" id="lead-name" name="name" required autocomplete="name" aria-describedby="err-name" />
+          <span class="field-error" id="err-name" data-error-for="name"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-email">Correo electrónico *</label>
+          <input type="email" id="lead-email" name="email" required autocomplete="email" aria-describedby="err-email" />
+          <span class="field-error" id="err-email" data-error-for="email"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-phone">Teléfono (opcional)</label>
+          <input type="tel" id="lead-phone" name="phone" autocomplete="tel" aria-describedby="err-phone" />
+          <span class="field-error" id="err-phone" data-error-for="phone"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-plan">Paquete / asunto</label>
+          <select id="lead-plan" name="plan">
+            <option value="general">Pregunta general</option>
+            <option value="consultatie">Consulta gratuita</option>
+            <option value="pagina-prezentare">Página de presentación (890 RON)</option>
+            <option value="site-corporate">Sitio Corporativo (2500 RON)</option>
+            <option value="aplicatie-web">Aplicación Web (Precio personalizado)</option>
+            <option value="suport">Soporte técnico</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-message">Sobre el proyecto *</label>
+          <textarea id="lead-message" name="message" required
+            placeholder="Cuéntanos brevemente qué deseas construir..." aria-describedby="err-message"></textarea>
+          <span class="field-error" id="err-message" data-error-for="message"></span>
+        </div>
+
+        <div id="lead-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <button id="lead-submit" class="btn btn-primary" type="submit">Enviar solicitud</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog> Portfolio Lightbox -->
+  <dialog id="lightbox-dialog" class="modal modal--lightbox" aria-labelledby="lightbox-title">
+    <div class="modal__header">
+      <h2 id="lightbox-title" class="modal__title" data-lightbox-title>Proyecto</h2>
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar la previsualización">&times;</button>
+    </div>
+    <div class="modal__body">
+      <div class="media-placeholder" data-lightbox-slot style="--ratio: 1037 / 583">
+        <span class="media-placeholder__title">Previsualización del proyecto</span>
+        <span class="media-placeholder__meta">1037 × 583</span>
+      </div>
+      <p class="lightbox-caption" data-lightbox-desc></p>
+    </div>
+  </dialog>
+</body>
+
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Cómo sabe Google qué sitios web aparecen primero?</title>
+  <meta name="description"
+    content="Una introducción técnica al crawling, la indexación, los algoritmos de clasificación, los backlinks y la intención de búsqueda: cómo decide Google qué sitios web llegan al puesto 1." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="David Hrelea" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://hrldev.ro/blog-cum-stie-google.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="HrlDEV" />
+  <meta property="og:title" content="¿Cómo sabe Google qué sitios web aparecen primero?" />
+  <meta property="og:description"
+    content="Una introducción técnica al crawling, la indexación, los algoritmos de clasificación, los backlinks y la intención de búsqueda: cómo decide Google qué sitios web llegan al puesto 1." />
+  <meta property="og:url" content="https://hrldev.ro/blog-cum-stie-google.html" />
+  <meta property="og:image" content="https://hrldev.ro/assets/blog/cum-stie-google-cover.jpg" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="1300" />
+  <meta property="og:image:alt" content="Ilustración editorial para el artículo Cómo sabe Google qué sitios web aparecen primero" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="¿Cómo sabe Google qué sitios web aparecen primero?" />
+  <meta name="twitter:description"
+    content="Una introducción técnica al crawling, la indexación, los algoritmos de clasificación, los backlinks y la intención de búsqueda: cómo decide Google qué sitios web llegan al puesto 1." />
+  <meta name="twitter:image" content="https://hrldev.ro/assets/blog/cum-stie-google-cover.jpg" />
+  <meta name="twitter:image:alt" content="Ilustración editorial para el artículo Cómo sabe Google qué sitios web aparecen primero" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://hrldev.ro/blog-cum-stie-google.html#article",
+        "headline": "¿Cómo sabe Google qué sitios web aparecen primero?",
+        "description": "Una introducción técnica al crawling, la indexación, los algoritmos de clasificación, los backlinks y la intención de búsqueda: cómo decide Google qué sitios web llegan al puesto 1.",
+        "datePublished": "2026-12-16",
+        "url": "https://hrldev.ro/blog-cum-stie-google.html",
+        "inLanguage": "es",
+        "author": {
+          "@type": "Person",
+          "name": "David Hrelea"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "HrlDEV",
+          "url": "https://hrldev.ro/"
+        },
+        "image": "https://hrldev.ro/assets/blog/cum-stie-google-cover.jpg"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://hrldev.ro/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://hrldev.ro/blog.html" },
+          { "@type": "ListItem", "position": 3, "name": "¿Cómo sabe Google qué sitios web aparecen primero?", "item": "https://hrldev.ro/blog-cum-stie-google.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="assets/clear%20glasses.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet" /></noscript>
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body class="page-blog-article">
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="HrlDEV, Página principal">
+        <img class="brand__mascot" src="assets/clear%20glasses.svg" alt="Logo HrlDEV" width="44" height="43" />
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav"
+        aria-label="Abrir el menú">
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <div class="site-nav__group site-nav__group--left">
+          <a class="nav-link" href="portofoliu.html">Portafolio</a>
+          <a class="nav-link" href="servicii.html">Servicios</a>
+          <a class="nav-link" href="blog.html">Blog</a>
+        </div>
+        <div class="site-nav__group site-nav__group--right">
+          <a class="nav-link" href="faq.html">FAQs</a>
+          <a class="nav-link" href="despre-noi.html">Sobre nosotros</a>
+          <button class="nav-link nav-link--btn" type="button" data-open-contact data-plan="general"
+            data-cta-source="header-blog-article" data-track="cta_click" data-track-label="Header Contact">
+            Contacto
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Pure White Editorial Blog Article Template -->
+    <section class="curtain-section curtain-sheet--white rfth-article-page" id="articol" data-curtain
+      data-nav-bg="#ffffff" data-nav-theme="light" aria-labelledby="article-title">
+      <!-- Top Cover Image: 40% viewport height cu filtru tint -->
+      <div class="rfth-article-cover" data-nav-bg="transparent" data-nav-theme="dark">
+        <picture>
+          <source srcset="assets/blog/cum-stie-google-cover.webp" type="image/webp" />
+          <img class="rfth-article-cover__img" src="assets/blog/cum-stie-google-cover.jpg"
+            alt="Ilustración editorial para el artículo Cómo sabe Google qué sitios web aparecen primero"
+            width="1000" height="1300" style="object-position: center 22%;" decoding="async" />
+        </picture>
+      </div>
+
+      <div class="rfth-article-container">
+        <article class="rfth-article">
+          <header class="rfth-article-header" data-reveal>
+            <h1 id="article-title" class="rfth-article-title">¿Cómo sabe Google qué sitios web aparecen primero?</h1>
+            <h3 class="rfth-article-author">David Hrelea</h3>
+          </header>
+
+          <div class="rfth-article-columns" data-reveal style="--reveal-delay: 50ms">
+            <div class="rfth-article-col">
+              <p>
+                Una introducción técnica al crawling, la indexación, los algoritmos de clasificación, los backlinks y la intención de búsqueda.
+              </p>
+              <p>
+                Cada vez que escribes una pregunta en Google y pulsas Intro, el motor de búsqueda analiza cientos de
+                miles de millones de páginas web y te devuelve las respuestas más relevantes en una fracción de segundo. ¿Qué ocurre
+                detrás del telón?
+              </p>
+              <p>
+                La respuesta corta es que el motor de búsqueda utiliza un índice, que funciona como una base de datos
+                muy bien organizada. En este momento, en el índice de Google hay clasificados más de 400 mil millones de
+                documentos y páginas web. Para gestionar de forma eficiente una base de datos tan grande, existe un algoritmo de
+                clasificación que determina la mejor respuesta para cada búsqueda. Para entender por qué un sitio web llega
+                al puesto 1 y otro a la página 10, debemos mirar bajo el capó, a las tres etapas fundamentales del
+                motor de búsqueda: crawling, indexación y clasificación (ranking).
+              </p>
+
+              <h2 class="rfth-article-subhead">La arquitectura que hay detrás: las 3 etapas de la búsqueda</h2>
+              <p>
+                Imagina Internet como una biblioteca infinita, en la que los libros están tirados por el suelo, sin
+                etiquetas, y aparecen millones de páginas nuevas cada día. La misión de Google es encontrar estas páginas,
+                catalogarlas y traerte exactamente el libro que necesitas. El proceso parte del código en bruto de
+                Internet (HTML, CSS, JavaScript e imágenes), pasa por el análisis, el renderizado y el almacenamiento en el índice de
+                Google y termina con la ordenación de los resultados bajo demanda en la página mostrada al usuario (SERP).
+              </p>
+
+              <h2 class="rfth-article-subhead">1. Crawling (Exploración de la web)</h2>
+              <p>
+                No existe un registro central de todos los sitios web del mundo. Por eso, Google utiliza programas
+                automatizados llamados rastreadores (o «arañas» / spiders), siendo el más conocido Googlebot.
+              </p>
+              <p>
+                Googlebot descubre una página nueva de dos maneras principales. La primera es siguiendo los enlaces, partiendo
+                de páginas ya conocidas y accediendo a todos los enlaces encontrados en ellas. La segunda es leyendo un
+                Sitemap, un archivo especial (XML Sitemap) que los propietarios de sitios web pueden enviar como mapa de
+                todas las páginas importantes del sitio.
+              </p>
+
+              <h2 class="rfth-article-subhead">2. La indexación (Catalogación de la información)</h2>
+              <p>
+                Después de que Googlebot descarga una página, comienza la etapa de indexación. Aquí, Google intenta entender de
+                qué trata esa página: analiza el texto, los títulos, las imágenes, los vídeos y las etiquetas del
+                código HTML.
+              </p>
+              <p>
+                Un detalle técnico esencial es el renderizado (rendering). Muchos sitios web modernos utilizan JavaScript para
+                cargar el contenido dinámico. Google utiliza una versión automatizada del navegador Chrome (Headless
+                Chromium) para ejecutar el código JavaScript y «ver» la página exactamente como la ve un usuario
+                humano.
+              </p>
+              <p>
+                También en esta etapa, Google identifica las páginas duplicadas. Si el mismo producto en una tienda en línea
+                puede accederse a través de dos enlaces diferentes, Google elige una sola versión principal, llamada página
+                canónica, que almacenará y mostrará en los resultados. También es importante desmontar un mito común:
+                el hecho de que una página haya sido explorada (crawled) no garantiza que también sea indexada. Si la página tiene
+                contenido de baja calidad, está duplicada o contiene la etiqueta noindex, Google la ignorará.
+              </p>
+
+              <h2 class="rfth-article-subhead">3. Ranking (Clasificación y entrega de los resultados)</h2>
+              <p>
+                Cuando escribes una búsqueda, entran en escena los algoritmos de clasificación. Estos no representan una única fórmula
+                matemática, sino un conjunto de sistemas, incluidos modelos de inteligencia artificial como RankBrain o BERT,
+                que evalúan cientos de factores en tiempo real.
+              </p>
+            </div>
+
+            <div class="rfth-article-col">
+              <h2 class="rfth-article-subhead">¿Cómo decide el algoritmo quién merece el puesto 1?</h2>
+              <p>
+                Para ordenar las páginas del índice, Google se basa en varios pilares principales: la intención de búsqueda,
+                la autoridad (los backlinks), la calidad del contenido y la experiencia del usuario.
+              </p>
+              <p>
+                Antes de buscar palabras clave, Google intenta entender qué quiere realmente obtener el usuario,
+                es decir, la intención de búsqueda (Search Intent). Si escribes «pizza», Google sabe que probablemente quieres pedir
+                una cercana, no leer la historia de la pizza en Wikipedia.
+              </p>
+              <p>
+                La intención informativa aparece cuando el usuario quiere averiguar algo o aprender, por ejemplo «cómo
+                funcionan los paneles solares», y Google muestra artículos explicativos, guías y vídeos de YouTube.
+                La intención de navegación aparece cuando alguien quiere llegar a un sitio específico, como «login eMAG» o «BCR
+                internet banking», situación en la que se muestra la página oficial de la marca correspondiente.
+              </p>
+              <p>
+                La intención comercial se manifiesta cuando el usuario compara opciones antes de comprar, por ejemplo
+                «el mejor portátil por menos de 4000 lei», recibiendo reseñas, rankings y tablas comparativas. La intención transaccional
+                indica que la persona está lista para comprar o actuar, como «comprar iPhone 16», donde
+                aparecen páginas de producto de tiendas en línea.
+              </p>
+
+              <h2 class="rfth-article-subhead">Los backlinks: los votos de confianza de Internet</h2>
+              <p>
+                En los años 90, los fundadores de Google, Larry Page y Sergey Brin, revolucionaron la búsqueda en línea con un algoritmo
+                llamado PageRank. La idea se inspiró en el ámbito académico: un artículo científico citado por muchos
+                investigadores de primer nivel es probablemente más valioso que uno que nadie cita.
+              </p>
+              <p>
+                En Internet, estas «citas» son los backlinks, es decir, enlaces desde otros sitios web que apuntan hacia
+                tu página. Sin embargo, no todos los votos son iguales: un solo enlace desde una publicación de renombre, una
+                universidad o una institución oficial vale mucho más que 100 enlaces desde blogs
+                oscuros o foros de spam.
+              </p>
+
+              <h2 class="rfth-article-subhead">La calidad del contenido (E-E-A-T) y la experiencia técnica</h2>
+              <p>
+                Google evalúa las páginas utilizando un marco llamado E-E-A-T (Experience, Expertise, Authoritativeness,
+                Trustworthiness, es decir, experiencia, especialización, autoridad y confianza). Por ejemplo, para un artículo
+                médico, Google favorecerá una página escrita o verificada por un médico frente a una publicación
+                anónima en un foro.
+              </p>
+              <p>
+                Además, también cuenta la parte técnica. Mediante mobile-first indexing, Google analiza principalmente la versión
+                móvil de tu sitio web, ya que la mayoría de las búsquedas provienen del teléfono. Igual de importantes son
+                la velocidad y la estabilidad (Core Web Vitals): si dos páginas tienen información igualmente buena, la que se
+                carga rápido y no «salta» en la pantalla mientras la lees tendrá una ventaja. Al mismo tiempo, el contexto del
+                usuario, como la ubicación, el idioma y el historial reciente, cambia los resultados: alguien que busca
+                «reparación de bicicletas» en Cluj verá resultados completamente diferentes a alguien de Bucarest.
+              </p>
+
+              <h2 class="rfth-article-subhead">¿Por qué importa todo esto en la vida diaria y en los negocios?</h2>
+              <p>
+                Entender cómo funcionan los motores de búsqueda no es útil solo para programadores o
+                especialistas en marketing. Para el usuario común, esto ofrece un filtro crítico: ahora sabes que
+                los primeros resultados marcados como «Patrocinado» son anuncios pagados y no reflejan necesariamente la mejor
+                calidad orgánica, y entiendes por qué formular con precisión una pregunta, cambiando la intención de búsqueda,
+                puede darte respuestas mucho mejores.
+              </p>
+              <p>
+                Para las empresas y los creadores de contenido, la visibilidad orgánica (SEO, Search Engine Optimization) es uno
+                de los canales más sostenibles para atraer clientes. Google no acepta dinero para clasificar un
+                sitio más arriba en los resultados orgánicos. Un negocio pequeño, pero con un sitio web rápido, bien estructurado técnicamente y con
+                artículos que responden claramente a las preguntas de los clientes, puede superar a corporaciones gigantes sin pagar
+                por cada clic.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="site-footer" data-nav-bg="transparent" data-nav-theme="light">
+    <div class="footer-landscape">
+      <picture>
+        <source srcset="assets/footer-clouds.webp" type="image/webp" />
+        <img class="footer-landscape__clouds-img" src="assets/footer-clouds.png" alt="Nubes atmosféricas en el cielo" width="960"
+          height="480" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <nav class="footer-arch-nav" aria-label="Navegación del pie de página">
+        <a class="footer-arch-link footer-arch-link--1" href="index.html">Inicio</a>
+        <a class="footer-arch-link footer-arch-link--2" href="despre-noi.html">Sobre nosotros</a>
+        <a class="footer-arch-link footer-arch-link--3" href="servicii.html">Servicios</a>
+        <a class="footer-arch-link footer-arch-link--4" href="portofoliu.html">Portafolio</a>
+        <a class="footer-arch-link footer-arch-link--5" href="blog.html">Blog</a>
+        <a class="footer-arch-link footer-arch-link--6" href="#contact-dialog" data-open-contact data-plan="general"
+          data-cta-source="footer-arch-contact">Contacto</a>
+      </nav>
+
+      <p class="footer-landscape__wordmark" aria-label="© hrlDEV">
+        <span class="footer-landscape__copyright" aria-hidden="true">&copy;</span><span>hrlDEV</span>
+      </p>
+
+      <picture>
+        <source srcset="assets/serFooter.webp" type="image/webp" />
+        <img class="footer-landscape__hill-img" src="assets/serFooter.png" alt="Paisaje de colinas HrlDEV" width="1800"
+          height="1200" loading="lazy" decoding="async" aria-hidden="true" />
+      </picture>
+
+      <button class="footer-scroll-top" type="button" data-scroll-top aria-label="Volver arriba">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M18 15l-6-6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+        <span>Arriba</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Shared Native <dialog> Lead Capture Modal -->
+  <dialog id="contact-dialog" class="modal" aria-labelledby="contact-dialog-title">
+    <div class="modal__header">
+      <div>
+        <h2 id="contact-dialog-title" class="modal__title">Hablemos de tu proyecto</h2>
+        <p class="modal__subtitle">Rellena el formulario y volveremos con una propuesta clara.</p>
+      </div>
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar la ventana">&times;</button>
+    </div>
+    <div class="modal__body">
+      <form id="lead-form" class="lead-form" novalidate>
+        <input type="hidden" id="lead-cta-source" name="cta_source" value="contact" />
+        <div class="honeypot" aria-hidden="true">
+          <label for="lead-company-url">Sitio web</label>
+          <input type="text" id="lead-company-url" name="company_url" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form-field">
+          <label for="lead-name">Nombre completo *</label>
+          <input type="text" id="lead-name" name="name" required autocomplete="name" aria-describedby="err-name" />
+          <span class="field-error" id="err-name" data-error-for="name"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-email">Correo electrónico *</label>
+          <input type="email" id="lead-email" name="email" required autocomplete="email" aria-describedby="err-email" />
+          <span class="field-error" id="err-email" data-error-for="email"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-phone">Teléfono (opcional)</label>
+          <input type="tel" id="lead-phone" name="phone" autocomplete="tel" aria-describedby="err-phone" />
+          <span class="field-error" id="err-phone" data-error-for="phone"></span>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-plan">Paquete / asunto</label>
+          <select id="lead-plan" name="plan">
+            <option value="general">Pregunta general</option>
+            <option value="consultatie">Consulta gratuita</option>
+            <option value="pagina-prezentare">Página de presentación (890 RON)</option>
+            <option value="site-corporate">Sitio Corporativo (2500 RON)</option>
+            <option value="aplicatie-web">Aplicación Web (Precio personalizado)</option>
+            <option value="suport">Soporte técnico</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="lead-message">Sobre el proyecto *</label>
+          <textarea id="lead-message" name="message" required
+            placeholder="Cuéntanos brevemente qué deseas construir..." aria-describedby="err-message"></textarea>
+          <span class="field-error" id="err-message" data-error-for="message"></span>
+        </div>
+
+        <div id="lead-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <button id="lead-submit" class="btn btn-primary" type="submit">Enviar solicitud</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+
+</html>
